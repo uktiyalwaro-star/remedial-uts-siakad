@@ -1,0 +1,34 @@
+{
+  "mahasiswa": [
+    {
+      "id": "2",
+      "nim": "230002",
+      "nama": "Siti",
+      "jurusan": "Sistem Informasi",
+      "semester": 2,
+      "email": "siti@gmail.com",
+      "hp": "08987654321"
+    }
+  ],
+  "matakuliah": [
+    {
+      "id": "1",
+      "kode": "IF101",
+      "nama": "Pemrograman Web",
+      "sks": 3,
+      "semester": 2,
+      "jurusan": "Informatika",
+      "dosen": "Pak Andi"
+    },
+    {
+      "id": "2",
+      "kode": "IF102",
+      "nama": "Basis Data",
+      "sks": 3,
+      "semester": 2,
+      "jurusan": "Informatika",
+      "dosen": "Bu Siti"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
